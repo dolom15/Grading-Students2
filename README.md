@@ -1,1 +1,1 @@
-# Grading-Students2
+# Grading-Students2 This code rounds student grades according to specific rules: if a grade is 38 or higher and within 2 points of the next multiple of 5, it rounds up; otherwise, it stays the same. It reads a list of grades, applies the rounding logic, and outputs the adjusted grades.
